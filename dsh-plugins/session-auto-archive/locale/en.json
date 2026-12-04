@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session auto-archive",
+    "description": "Provides the archive_old_sessions tool, which moves conversations whose last activity is older than a chosen number of days (30 by default) into DSH's archived sessions list. It covers every workspace (project folder) and ungrouped session in the profile, not only the current folder. Archived sessions leave the workspace conversation lists but keep their full history and can be restored from the archived list. Pinned sessions, subagent child sessions, and sessions with running work or active schedule reminders are skipped. Call the tool from an Automation task to archive old conversations on a schedule."
+  }
+}

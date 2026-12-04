@@ -1,0 +1,8 @@
+# Session auto-archive — bundle patch.
+#
+# Inserts the Host plugin row that registers the `archive_old_sessions` tool.
+# The row is addressable by id `session-auto-archive`; override it from the
+# profile's own cordis.patch.yml only if you need to disable or replace it.
+- insert:
+    - id: session-auto-archive
+      name: dsh-session-auto-archive

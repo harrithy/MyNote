@@ -1,0 +1,24 @@
+{
+  "name": "dsh-session-auto-archive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Host plugin that archives DSH sessions (conversations) which have been inactive for longer than a configurable threshold, through the workspace archive set.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
